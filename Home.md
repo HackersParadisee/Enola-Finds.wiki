@@ -30,7 +30,7 @@ This tool is perfect for ethical hackers, cybersecurity professionals, and pente
 To install and run **Enola-Finds**, follow the steps below:
 
 ### Prerequisites
-- A Debian-based Linux distribution (e.g., Ubuntu)
+- A Debian-based Linux distribution (e.g., Parrot , Kali-Linux )
 - Sudo privileges
 
 ### Installation Steps:
@@ -42,12 +42,12 @@ To install and run **Enola-Finds**, follow the steps below:
 
 2. Make the script executable:
     ```bash
-    chmod +x enola-finds.sh
+    chmod +x Enola-Finds.sh
     ```
 
 3. Run the installation script:
     ```bash
-    ./enola-finds.sh
+    ./Enola-Finds.sh
     ```
 
 This script installs all the necessary dependencies and tools for you, including `nmap`, `dnsenum`, `Sublist3r`, and others.
@@ -59,7 +59,7 @@ This script installs all the necessary dependencies and tools for you, including
 To start **Enola-Finds**, simply run the following command:
 
 ```bash
-./enola-finds.sh
+./Enola-Finds.sh
 ```
 
 After launching, you'll be prompted to provide a target domain or IP address. You can choose from several tools, or run all tools in sequence for a comprehensive scan.
